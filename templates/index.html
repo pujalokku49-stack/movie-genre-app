@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Genre Predictor</title>
+</head>
+<body>
+
+<h1>Movie Genre Predictor 🎬</h1>
+
+<form action="/predict" method="POST">
+    <textarea name="plot" rows="8" cols="60" placeholder="Enter movie plot">{{ plot | default('') }}</textarea><br><br>
+    <button type="submit">Predict</button>
+</form>
+
+{% if prediction %}
+    <h2>Predicted Genre: {{ prediction }}</h2>
+{% endif %}
+
+</body>
+</html>
